@@ -1,0 +1,3 @@
+# Optional: only needed to use the local Ollama backend on your own machine
+-r requirements.txt
+ollama>=0.4
